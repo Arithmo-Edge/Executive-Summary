@@ -246,7 +246,7 @@
             url: "arithmo-edge.github.io/hq",
             color: "#F59E0B",
             rule: "Command & Supreme Headquarters AI",
-            desc: "Monotonic HQ governance, arbitration & supreme Headquarters AI.",
+            desc: "Dynamic HQ governance, arbitration & supreme Headquarters AI.",
           },
           {
             id: "db",
@@ -534,7 +534,7 @@
             resBox.className =
               "mt-4 p-3 rounded bg-rose-500/10 border border-rose-400/30 text-xs font-mono text-rose-300";
             resBox.textContent =
-              "Arithmo Alert AI triggered! Soft-Pinch Warning issued. Cost: -1 ELO penalty.";
+              "Arithmo Alert AI triggered! Soft-Pinch Warning issued. Cost: Soft-Pinch Warning / 0 ELO.";
           } else {
             resBox.className =
               "mt-4 p-3 rounded bg-amber-500/10 border border-amber-400/30 text-xs font-mono text-amber-300";
