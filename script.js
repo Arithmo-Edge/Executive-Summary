@@ -147,7 +147,7 @@
           {
             id: "core",
             name: "Core Portal (Hub)",
-            url: "rayaantasnim.github.io/arithmo-edge",
+            url: "arithmo-edge.github.io",
             color: "#00F0FF",
             rule: "Central Gateway & Global Auth",
             desc: "Central gateway, global telemetry & unified auth entry.",
@@ -155,7 +155,7 @@
           {
             id: "nt",
             name: "#1 Number Theory",
-            url: "rayaantasnim.github.io/arithmo-edge/nt",
+            url: "arithmo-edge.github.io/nt",
             color: "#00F0FF",
             rule: "Rated / Unrated Arena",
             desc: "Dedicated General & Expert ELO ladder for Number Theory (#00F0FF).",
@@ -163,7 +163,7 @@
           {
             id: "alg",
             name: "#2 Algebra",
-            url: "rayaantasnim.github.io/arithmo-edge/algebra",
+            url: "arithmo-edge.github.io/algebra",
             color: "#8B5CF6",
             rule: "Rated / Unrated Arena",
             desc: "Dedicated General & Expert ELO ladder for Algebra (#8B5CF6).",
@@ -171,7 +171,7 @@
           {
             id: "geo",
             name: "#3 Geometry",
-            url: "rayaantasnim.github.io/arithmo-edge/geometry",
+            url: "arithmo-edge.github.io/geometry",
             color: "#F59E0B",
             rule: "Rated / Unrated Arena",
             desc: "Dedicated General & Expert ELO ladder for Geometry (#F59E0B).",
@@ -179,7 +179,7 @@
           {
             id: "comb",
             name: "#4 Combinatorics & Permutation",
-            url: "rayaantasnim.github.io/arithmo-edge/combinatorics",
+            url: "arithmo-edge.github.io/combinatorics",
             color: "#10B981",
             rule: "Rated / Unrated Arena",
             desc: "Dedicated General & Expert ELO ladder for Combinatorics (#10B981).",
@@ -187,7 +187,7 @@
           {
             id: "mix",
             name: "#5 Mixed Mathematical Olympiad",
-            url: "rayaantasnim.github.io/arithmo-edge/mixed-olympiad",
+            url: "arithmo-edge.github.io/mixed-olympiad",
             color: "#F43F5E",
             rule: "Primary Anchor for All-Rounder Rating",
             desc: "Primary anchor for Overall All-Rounder Rating (#F43F5E).",
@@ -195,15 +195,15 @@
           {
             id: "contest",
             name: "#6 Contest Section",
-            url: "rayaantasnim.github.io/arithmo-edge/contests",
+            url: "arithmo-edge.github.io/contests",
             color: "#00F0FF",
-            rule: "7-Day Calendar & 1v1 Blitz",
-            desc: "7-day contest calendar, 1v1 Blitz & Virtual Gym.",
+            rule: "Mon–Thu Daily, Fri Flagship & 1v1 Blitz",
+            desc: "Mon–Thu Daily Arena Rounds, Fri Flagship Rounds, Sat Special Windows, Periodic Sunday Mega Arena Contests, T-30s Pre-Match Contract Lock, 1v1 Blitz & Virtual Gym.",
           },
           {
             id: "standings",
             name: "#7 Public Standings",
-            url: "rayaantasnim.github.io/arithmo-edge/standings",
+            url: "arithmo-edge.github.io/standings",
             color: "#00F0FF",
             rule: "14 Live Leaderboards + Patrons",
             desc: "14 live leaderboards + official Wall of Patrons.",
@@ -211,7 +211,7 @@
           {
             id: "ai",
             name: "#8 Arithmo Personal AI",
-            url: "rayaantasnim.github.io/arithmo-edge/personal-ai",
+            url: "arithmo-edge.github.io/personal-ai",
             color: "#00F0FF",
             rule: "Socratic Tutor (Locked in Matches)",
             desc: "Personalized Socratic guidance (hard-locked during live contests).",
@@ -219,7 +219,7 @@
           {
             id: "academy",
             name: "#9 Arithmo Academy Arena",
-            url: "rayaantasnim.github.io/arithmo-edge/academy",
+            url: "arithmo-edge.github.io/academy",
             color: "#8B5CF6",
             rule: "B2B Cohorts & KYB Verification",
             desc: "Institutional cohorts, KYB verification & Arithmo Guild AI.",
@@ -227,7 +227,7 @@
           {
             id: "forge",
             name: "#10 Arithmo Forge",
-            url: "rayaantasnim.github.io/arithmo-edge/forge",
+            url: "arithmo-edge.github.io/forge",
             color: "#00F0FF",
             rule: "Problem Authoring Studio",
             desc: "Problem creation, SymPy verification & Golden Vault pipeline.",
@@ -235,7 +235,7 @@
           {
             id: "socials",
             name: "#11 Arithmo Socials",
-            url: "rayaantasnim.github.io/arithmo-edge/socials",
+            url: "arithmo-edge.github.io/socials",
             color: "#00F0FF",
             rule: "Blog-to-Lab (+5 ELO) & Appeals",
             desc: "Blog-to-Lab (+5 ELO), 2000+ Expert Q&A & Forensic Appeals.",
@@ -243,7 +243,7 @@
           {
             id: "hq",
             name: "#12 Headquarters Core",
-            url: "rayaantasnim.github.io/arithmo-edge/hq",
+            url: "arithmo-edge.github.io/hq",
             color: "#F59E0B",
             rule: "Command & Supreme Headquarters AI",
             desc: "Monotonic HQ governance, arbitration & supreme Headquarters AI.",
@@ -251,7 +251,7 @@
           {
             id: "db",
             name: "#13 Arithmo Database",
-            url: "rayaantasnim.github.io/arithmo-edge/database",
+            url: "arithmo-edge.github.io/database",
             color: "#00F0FF",
             rule: "Post-#1–#12 Launch Archive",
             desc: "Launches after #1–#12; houses past rounds + world IMO/Putnam archives + AI editorials.",
@@ -291,7 +291,7 @@
         });
         renderPortalConsole(PORTALS[0]);
 
-        // 5. Widget #2: Interactive 5-Arena & 60-Tier ELO Rank Simulator
+        // 5. Widget #2: Interactive 5-Arena & 60-Tier Weighted (70/30) ELO Rank Simulator (TRK-11 to TRK-15)
         const ARENAS = [
           { name: "Number Theory", color: "#00F0FF", prefix: "ARITHMETIC" },
           { name: "Algebra", color: "#8B5CF6", prefix: "ALGEBRAIC" },
@@ -353,19 +353,18 @@
         });
 
         function updateSimulator() {
-          const gen = Number(genRange.value);
-          const exp = Number(expRange.value);
-          genValDisplay.textContent = gen;
-          expValDisplay.textContent = exp;
+          const generalELO = Number(genRange.value);
+          const expertELO = Number(expRange.value);
+          genValDisplay.textContent = generalELO;
+          expValDisplay.textContent = expertELO;
 
-          const avg = (gen + exp) / 2;
-          simAvgDisplay.textContent = Number.isInteger(avg)
-            ? avg
-            : avg.toFixed(1);
+          const weightedELO = Math.round((0.70 * expertELO) + (0.30 * generalELO));
+          simAvgDisplay.textContent = weightedELO;
 
           const bracket =
-            TIER_BRACKETS.find((tb) => avg >= tb.min && avg <= tb.max) ||
-            TIER_BRACKETS[11];
+            TIER_BRACKETS.find(
+              (tb) => weightedELO >= tb.min && weightedELO <= tb.max,
+            ) || TIER_BRACKETS[11];
           const arena = ARENAS[selectedArenaIndex];
 
           simArenaLabel.textContent = `${arena.name} Arena`;
@@ -413,7 +412,7 @@
             badge: "Peer-Hacking & Edge-Case Auditing",
             color: "#F59E0B",
             content:
-              'Dedicated peer-hacking window (<span class="font-mono text-amber-300">6h</span> after daily rounds / <span class="font-mono text-amber-300">2h</span> after Sunday Mega). Catching logical flaws triggers a <span class="font-mono text-amber-300">2-min SymPy Global Rejudge</span>!',
+              'Dedicated peer-hacking window (<span class="font-mono text-amber-300">6h</span> after Mon–Thu Daily / Fri Flagship rounds &amp; <span class="font-mono text-amber-300">2h</span> after Periodic Sunday Mega contests), governed by the <span class="font-mono text-amber-300">T-30s Pre-Match Contract Lock</span> &amp; <span class="font-mono text-amber-300">5-Min Contract</span> commitment window. Catching logical flaws triggers a <span class="font-mono text-amber-300">2-min SymPy Global Rejudge</span>!',
           },
         };
 
